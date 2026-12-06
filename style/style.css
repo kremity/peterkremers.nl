@@ -2,18 +2,15 @@
 /* Custom fonts */
 @font-face {
     font-family: 'Tenorite';
-    src: url(/fonts/29595851800.ttf);
+    src: url(/fonts/Tenorite.woff2) format('woff2');
+    font-display: swap;
   }
 
 @font-face {
     font-family: 'Tenorite Italic';
-    src: url(/fonts/26622973498.ttf);
+    src: url(/fonts/Tenorite-Italic.woff2) format('woff2');
+    font-display: swap;
   }
-
-@viewport {
-    width: device-width;
-    zoom: 1.0;
-}
 
 /* margin 0 and padding 0 for all elements + border-box to resize the window */
 * {
@@ -132,13 +129,6 @@
             padding: .5em;
         }
 
-            /* .gmail {
-                height: 30px;
-                width: 38px;
-                filter: grayscale(70%);
-                transition: transform .2s;
-            } .gmail:hover { transform: scale(1.1);} */
-            
             .linkedin {
                 height: 35px;
                 width: 35px;
@@ -304,4 +294,4 @@
             margin: 0;
             margin-bottom: 20px;
         }
-    }
+    }
