@@ -1,23 +1,27 @@
 /* ---- Main section ---- */
 /* Custom fonts */
 @font-face {
-    font-family: 'Tenorite';
-    src: url(/fonts/Tenorite.woff2) format('woff2');
+    font-family: 'Figtree';
+    src: url(/fonts/Figtree.woff2) format('woff2');
+    font-style: normal;
+    font-weight: 300 900;
     font-display: swap;
-  }
+}
 
 @font-face {
-    font-family: 'Tenorite Italic';
-    src: url(/fonts/Tenorite-Italic.woff2) format('woff2');
+    font-family: 'Figtree';
+    src: url(/fonts/Figtree-Italic.woff2) format('woff2');
+    font-style: italic;
+    font-weight: 300 900;
     font-display: swap;
-  }
+}
 
 /* margin 0 and padding 0 for all elements + border-box to resize the window */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Tenorite', sans-serif;
+    font-family: 'Figtree', sans-serif;
     color: #A9A196;
 }
 
@@ -35,7 +39,7 @@
 
     .header-text {
         /* outline: solid purple; */
-        font-family: 'Tenorite Italic', sans-serif;
+        font-family: 'Figtree', sans-serif;
         font-style: italic;
         font-size: 14px;
         color: #D78450;
